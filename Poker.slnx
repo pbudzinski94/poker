@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Poker/Poker.vcxproj" Id="52109dd9-fd0d-4977-a167-569b5fed15e1" />
+</Solution>
